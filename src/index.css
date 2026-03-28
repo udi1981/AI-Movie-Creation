@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Heebo:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+@theme {
+  --font-sans: "Inter", "Heebo", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  
+  --color-magic-purple: #6366f1;
+  --color-magic-pink: #ec4899;
+  --color-magic-blue: #3b82f6;
+}
+
+body {
+  @apply bg-slate-950 text-slate-50 min-h-screen font-sans;
+  background: radial-gradient(circle at 50% 0%, #1e1b4b 0%, #020617 100%);
+}
+
+.glass {
+  @apply bg-white/10 backdrop-blur-md border border-white/20;
+}
+
+.magic-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-magic-blue via-magic-purple to-magic-pink;
+}
+
+.rtl {
+  direction: rtl;
+}
